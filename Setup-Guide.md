@@ -37,4 +37,3 @@ Using the instructions below, your Azure tenant will have the following resource
    | `ACS:ConnectionString` | [your-saved-acs-connection-string] | Used by CNS to obtain an application Id |
    | `CosmosDbConfiguration:ConnectionString` | [your-saved-cosmosdb-connection-string] | Used to save registrations and notifications |
 
-... WIP
